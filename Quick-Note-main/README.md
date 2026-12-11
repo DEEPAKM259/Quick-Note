@@ -72,6 +72,6 @@ The application uses SQLite to store notes. The database file is created automat
 
 ## Author
 
-Divith
+DEEPAK M
 
-GitHub: [divith180308-vsb](https://github.com/divith180308-vsb)
+
